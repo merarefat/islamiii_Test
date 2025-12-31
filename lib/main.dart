@@ -14,8 +14,8 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      initialRoute: AppRoutes.routeNamee,
-      routes: {AppRoutes.routeNamee: (context) => HomeScreen()},
+      initialRoute: AppRoutes.routeName,
+      routes: {AppRoutes.routeName: (context) => HomeScreen()},
     );
   }
 }
